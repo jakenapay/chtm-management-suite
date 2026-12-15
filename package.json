@@ -1,0 +1,12 @@
+{
+  "name": "chtm-suite",
+  "private": true,
+  "description": "Only needed to rebuild assets/css/app.css after changing Tailwind classes. Not required to run the app.",
+  "scripts": {
+    "build": "tailwindcss -i ./resources/app.css -o ./assets/css/app.css --minify",
+    "watch": "tailwindcss -i ./resources/app.css -o ./assets/css/app.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
